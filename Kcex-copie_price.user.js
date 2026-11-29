@@ -3,6 +3,8 @@
 // @namespace    kcex-copie-price
 // @version      1.0
 // @description  Corrige le collage de prix au format 74,488.5 dans les champs de KCEX (la virgule des milliers était lue comme une virgule décimale).
+// @downloadURL  https://raw.githubusercontent.com/DizzzBoum/tradingview-userscripts/main/Kcex-copie_price.user.js
+// @updateURL    https://raw.githubusercontent.com/DizzzBoum/tradingview-userscripts/main/Kcex-copie_price.user.js
 // @match        https://www.kcex.com/*
 // @match        https://kcex.com/*
 // @run-at       document-start
