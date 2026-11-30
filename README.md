@@ -29,6 +29,9 @@ Le script nettoie le texte au moment du collage. Formats gérés :
 
 Rien à régler, il agit tout seul sur tous les champs de KCEX.
 
+![Copie Price](images/CopiePrice1.png)
+![Copie Price](images/CopiePrice2.png)
+
 ---
 
 ## 2. `Kcex-estimation_pnl.user.js` : estimation de perte / gain au SL et au TP
