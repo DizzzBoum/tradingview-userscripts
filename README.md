@@ -61,6 +61,8 @@ Les montants **suivent le curseur de Qty en direct** : bouge le curseur, la pert
 | **Frais** | Coché : les frais sont inclus. Décoché : perte et gain bruts. Mémorisé. |
 
 Si la Qty est en **%**, le script la convertit en % de *Max Long* / *Max Short*, plafonné à 100 %. Si elle est en USDT, il met directement le montant.
+![Estimation PnL mode auto](images/PnlPertesAuto1.png)
+![Estimation PnL mode auto](images/PnlPertesAuto2.png)
 
 ### Comment c'est calculé
 
