@@ -41,6 +41,8 @@ Affiche, sous la case TP/SL de KCEX Futures, un cadre **« Estimation PnL »** (
 ### Prérequis
 - Entrée, TP et SL renseignés, en mode **« By trigger price »** (pas en %).
 - Le sens (long / short) est **déduit** des prix : TP au-dessus de l'entrée et SL en dessous = long, l'inverse = short.
+![Estimation PnL](images/PnlPertes1.png)
+![Estimation PnL](images/PnlPertes2.png)
 
 ### Ce que tu vois
 - **Au SL** (rouge) : la perte estimée en USDT, avec les frais et le ROI.
