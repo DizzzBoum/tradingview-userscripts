@@ -81,4 +81,4 @@ Si tu ouvres en **market**, l'ouverture coûte aussi 0,01 % : dans le script, ch
 
 ---
 
-*SSABC*
+*Fantomask_de_SSABC*
